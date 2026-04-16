@@ -1,0 +1,17 @@
+# Virtual environment
+mt_project/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac files
+.DS_Store
+
+# Logs
+*.log
+
+# Environment variables
+.env
